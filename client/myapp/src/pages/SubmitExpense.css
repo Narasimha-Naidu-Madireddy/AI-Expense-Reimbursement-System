@@ -1,0 +1,267 @@
+.submit-page {
+    min-height: 100vh;
+    padding: 35px;
+    background: #f1f5f9;
+    color: #1e293b;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Header */
+
+.submit-header {
+    margin-bottom: 30px;
+}
+
+.back-button {
+    background: transparent;
+    border: none;
+    color: #2563eb;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 25px;
+    transition: 0.2s ease;
+}
+
+.back-button:hover {
+    color: #1e40af;
+    transform: translateX(-3px);
+}
+
+.submit-header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.submit-header p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Expense Form */
+
+.expense-form {
+    max-width: 950px;
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+}
+
+.form-section {
+    margin-bottom: 32px;
+}
+
+.form-section h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 22px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Form Grid */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label,
+.form-section > label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+}
+
+/* Input Fields */
+
+.form-group input,
+.form-group select,
+.form-section input,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #1e293b;
+    background: #fff;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.form-group input:hover,
+.form-group select:hover,
+.form-group textarea:hover {
+    border-color: #94a3b8;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus,
+.form-section input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+.form-section > input {
+    margin-top: 10px;
+    background: #f8fafc;
+}
+
+.full-width {
+    margin-top: 22px;
+}
+
+.form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+/* Receipt Upload */
+
+.upload-box {
+    padding: 35px 25px;
+    border: 2px dashed #93c5fd;
+    background: #eff6ff;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.25s ease;
+}
+
+.upload-box:hover {
+    background: #dbeafe;
+    border-color: #2563eb;
+}
+
+.upload-box input {
+    max-width: 100%;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+.upload-box p {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
+.upload-box .file-name {
+    color: #2563eb;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+/* Submit Button */
+
+.submit-button {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(120deg, #1d4ed8, #3b82f6);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.submit-button:hover {
+    background: linear-gradient(120deg, #1e40af, #2563eb);
+    box-shadow: 0 5px 14px rgba(37, 99, 235, 0.2);
+    transform: translateY(-2px);
+}
+
+.submit-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Error Message */
+
+.error-message {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 15px;
+    margin-bottom: 22px;
+    border-radius: 9px;
+    border: 1px solid #fecaca;
+    font-size: 14px;
+}
+
+/* AI Validation Result */
+
+.result-box {
+    background: #ecfdf5;
+    color: #166534;
+    padding: 22px;
+    border-radius: 10px;
+    margin-bottom: 22px;
+    border: 1px solid #bbf7d0;
+    overflow-wrap: anywhere;
+}
+
+.result-box h2,
+.result-box h3 {
+    margin-bottom: 10px;
+}
+
+.result-box p {
+    margin-top: 10px;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+/* Responsive */
+
+@media (max-width: 750px) {
+    .submit-page {
+        padding: 22px;
+    }
+
+    .expense-form {
+        padding: 25px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .submit-page {
+        padding: 15px;
+    }
+
+    .expense-form {
+        padding: 18px;
+    }
+
+    .submit-header h1 {
+        font-size: 23px;
+    }
+
+    .upload-box {
+        padding: 25px 15px;
+    }
+}

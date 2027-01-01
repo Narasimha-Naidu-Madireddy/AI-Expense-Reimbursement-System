@@ -1,0 +1,266 @@
+.register-container {
+    min-height: 100vh;
+    display: flex;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    background: #f8fafc;
+}
+
+/* Left Section */
+.register-left {
+    width: 42%;
+    background: linear-gradient(135deg, #102a56, #1e40af, #2563eb);
+    color: white;
+    padding: 50px 55px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.register-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.register-brand-icon {
+    width: 45px;
+    height: 45px;
+    background: white;
+    color: #1e40af;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.register-brand h2 {
+    font-size: 24px;
+}
+
+.register-welcome {
+    max-width: 450px;
+}
+
+.register-welcome span {
+    display: inline-block;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #bfdbfe;
+    margin-bottom: 22px;
+}
+
+.register-welcome h1 {
+    font-size: 40px;
+    line-height: 1.25;
+    margin-bottom: 22px;
+}
+
+.register-welcome p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #dbeafe;
+}
+
+.register-footer {
+    font-size: 12px;
+    color: #bfdbfe;
+}
+
+/* Right Section */
+.register-right {
+    width: 58%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 35px;
+}
+
+.register-card {
+    width: 100%;
+    max-width: 470px;
+    background: white;
+    padding: 35px 40px;
+    border-radius: 16px;
+    box-shadow: 0 12px 40px rgba(15, 23, 42, 0.08);
+}
+
+.register-heading {
+    margin-bottom: 25px;
+}
+
+.register-heading h2 {
+    font-size: 27px;
+    color: #172554;
+    margin-bottom: 8px;
+}
+
+.register-heading p {
+    font-size: 14px;
+    color: #64748b;
+}
+
+/* Form */
+.register-form-group {
+    margin-bottom: 16px;
+}
+
+.register-form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 7px;
+}
+
+.register-form-group input {
+    width: 100%;
+    height: 44px;
+    padding: 0 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    font-size: 13px;
+    color: #1e293b;
+    background: white;
+}
+
+.register-form-group input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Password */
+.register-password-wrapper {
+    position: relative;
+}
+
+.register-password-wrapper input {
+    padding-right: 65px;
+}
+
+.register-password-toggle {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Messages */
+.register-error,
+.register-success {
+    padding: 11px;
+    margin-bottom: 15px;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+.register-error {
+    background: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+}
+
+.register-success {
+    background: #f0fdf4;
+    color: #15803d;
+    border: 1px solid #bbf7d0;
+}
+
+/* Submit Button */
+.register-submit-button {
+    width: 100%;
+    height: 47px;
+    border: none;
+    border-radius: 8px;
+    background: #1e40af;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.register-submit-button:hover {
+    background: #1d4ed8;
+}
+
+.register-submit-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+/* Login Navigation */
+.register-login {
+    margin-top: 22px;
+    text-align: center;
+    font-size: 13px;
+    color: #64748b;
+}
+
+.register-login button {
+    margin-left: 5px;
+    border: none;
+    background: transparent;
+    color: #2563eb;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .register-left {
+        padding: 35px;
+    }
+
+    .register-welcome h1 {
+        font-size: 32px;
+    }
+
+    .register-card {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 650px) {
+    .register-container {
+        flex-direction: column;
+    }
+
+    .register-left {
+        width: 100%;
+        min-height: 230px;
+        padding: 28px;
+    }
+
+    .register-welcome {
+        margin-top: 35px;
+    }
+
+    .register-welcome h1 {
+        font-size: 28px;
+    }
+
+    .register-welcome p {
+        font-size: 13px;
+    }
+
+    .register-footer {
+        margin-top: 30px;
+    }
+
+    .register-right {
+        width: 100%;
+        padding: 22px 16px;
+    }
+
+    .register-card {
+        padding: 27px 21px;
+    }
+}
